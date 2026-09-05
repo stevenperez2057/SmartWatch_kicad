@@ -1,0 +1,11 @@
+{
+  "source_commit": "d3cd96f002ebdafa0c14448e4e37048a9ea6fe2f",
+  "purpose": "Same-name, same-native-identifier project at a different repository-relative path",
+  "files": {
+    "SmartWatch V5.kicad_pro": "99e85a5e798a9d96ce4498d9001e356316609c81df1dcf4dbd6eb54d3538667d",
+    "SmartWatch V5.kicad_sch": "51ef09c3ac7f9d0256c1b0aa6883d0366e1ee4ec43f696f6a241ae91e24bfdfc",
+    "SmartWatch V5.kicad_pcb": "7e022b4d5349d733cc9f69f4e3e93621ff2cfe4bd13da43f179c19d7b7297d73",
+    "sym-lib-table": "bc4e41cde51783837cf57b0c9f0e5083100dee809cd3c76dadc01a70187fe6ff",
+    "symbol_library.kicad_sym": "5a16855fccc0e4cce4d779caa287a4a4e849a0c1ae241ef58b6d8366bae2d319"
+  }
+}

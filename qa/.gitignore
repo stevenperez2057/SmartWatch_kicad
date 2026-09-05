@@ -1,0 +1,9 @@
+# Machine-local state produced while opening test fixtures.
+*.kicad_prl
+*.lck
+.DS_Store
+fp-info-cache
+_autosave-*
+*-backups/
+.history/
+_restore_backup_*/
